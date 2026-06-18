@@ -8,7 +8,7 @@
 
 ---
 
-## 📌 Overview
+## Overview
 This repository contains a series of Deep Learning projects focused on 
 automated disease classification from medical images using Convolutional 
 Neural Networks (CNNs) and Transfer Learning techniques.
@@ -19,9 +19,9 @@ Grad-CAM explainability visualizations.
 
 ---
 
-## 🗂️ Projects
+## Projects
 
-### ✅ Project 1 — Deep Learning-Based Classification of Normal and Pneumonia X-Rays
+### Project 1 — Deep Learning-Based Classification of Normal and Pneumonia X-Rays
 > **Status: Complete**
 
 | Detail | Value |
