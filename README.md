@@ -41,3 +41,7 @@ Grad-CAM explainability visualizations.
 - Callbacks: EarlyStopping, ModelCheckpoint, ReduceLROnPlateau
 
 **Results:**
+precision    recall  f1-score
+NORMAL       0.88      0.78      0.82
+
+
