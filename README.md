@@ -1,6 +1,6 @@
 # DL-Based-Classification-of-Medical-Images
 
-### Deep Learning-Based Classification of Medical Images
+### Deep Learning-Based Classification of Medical Images .
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange)
