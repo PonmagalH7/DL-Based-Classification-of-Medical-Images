@@ -198,7 +198,7 @@ git clone https://github.com/PonmagalH7/DL-Based-Classification-of-Medical-Image
 
 2. Open the relevant notebook in Google Colab
 
-3. Run all cells sequentially
+3. Run all cell sequentially
 
 ---
 
